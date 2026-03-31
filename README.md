@@ -1,39 +1,44 @@
 # Project Overview
-This project focuses on predicting diseases using machine learning models trained on symptom‑based datasets. The goal is to input a set of symptoms and receive a predicted disease along with probabilities and model insights.
-The project demonstrates:
+This project builds a **machine learning pipeline** to predict diseases based on patient features using **classification models, resampling techniques, and cross‑validation.** It is fully implemented in **Databricks**using **PySpark/Python**, making it scalable and cloud‑ready.
 
-Data preprocessing
-Feature engineering
-Multi‑class classification
-Model training and evaluation
-Practical prediction interface
+# Predictions
+This ML pipeline can:
+- Take **user symptoms/inputs**
+- Predict the **most likely disease**
+- Display **model confidence/probability**
+-  Support multiple disease classes
 
-## Features of the Project
- 1. Data Preprocessing
-
-Handling missing data
-Label encoding
-One‑hot encoding of symptoms
-Feature normalization where needed
-
- 2. Feature Engineering
-
-Symptom indexing
-Binary symptom matrix creation
-Severity mapping (if included)
-
- 3. Machine Learning Models Implemented
-
-Random Forest
-Decision Tree
-Support Vector Machine (SVM)
+# Project Overview
+The goal of this project is to develop a **robust disease prediction model** using a structured medical dataset. \
+The workflow includes:
+- Data ingestion from Databricks Volumes
+- Exploratory data analysis & class distribution visualization
+- Handling imbalanced datasets with RandomOverSampler
+- Label encoding for categorical features
+- Training multiple machine learning models
+- Evaluating models using Stratified K‑Fold cross-validation
+- Confusion matrix heatmap visualizations for deeper insights
 
 
+# Workflow
+ **1. Load dataset** - improved_disease_dataset.csv from Databricks volume
+ 
+**2. Proprocess data** - improved_disease_dataset.csv from Databricks volume
 
-Models are evaluated using accuracy, confusion matrix, and classification reports.
+**3. Train + Compare models** - *Decision Tree, Random Forest, SVM, Logistic Regression (with GridSearch)*
 
- 4. Predictions
+**4. Evaluate results** - Cross‑validation accuracy + confusion matrix heatmaps
 
-User inputs a set of symptoms
-Model outputs the predicted disease
-Displays model confidence/probability
+# Key Highlights
+- Balanced all disease classes using oversampling
+- SVM & Random Forest achieved strong performance
+- Logistic Regression tuned using GridSearchCV
+- Clear visual insights using seaborn/matplotlib
+
+# Tech Stack Used
+- Python (NumPy, Pandas)
+- Scikit-Learn
+- Seaborn & Matplotlib
+- Imbalanced-Learn
+- Databricks Notebooks
+
